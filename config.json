@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartpetch",
+        "uuid": 7705152,
+        "checksum": "ioki2c"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
