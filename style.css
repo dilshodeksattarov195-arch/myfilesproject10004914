@@ -1,0 +1,10 @@
+body { background: #da0b20; margin: 0; font-family: sans-serif; }
+.analytics-view { padding: 43px; display: flex; }
+.block-notify-0 { color: #3e4c5e; font-size: 16px; margin-bottom: 5px; }
+.block-filter-1 { color: #8c0595; font-size: 14px; margin-bottom: 5px; }
+.block-cluster-2 { color: #cf950c; font-size: 16px; margin-bottom: 5px; }
+.block-payment-3 { color: #647bed; font-size: 16px; margin-bottom: 5px; }
+.block-search-4 { color: #21cea5; font-size: 14px; margin-bottom: 5px; }
+.block-cache-5 { color: #783cd; font-size: 20px; margin-bottom: 5px; }
+.block-token-6 { color: #15d531; font-size: 15px; margin-bottom: 5px; }
+.block-search-7 { color: #ca482f; font-size: 20px; margin-bottom: 5px; }
